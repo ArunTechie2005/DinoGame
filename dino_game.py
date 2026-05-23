@@ -2,6 +2,18 @@ import pygame
 import sys
 import random
 
+# Project Done BY: Arun Kumar N A, git hub link : https://github.com/ArunTechie2005
+
+
+
+
+
+
+
+
+
+
+
 # Initialize pygame
 pygame.init()
 
